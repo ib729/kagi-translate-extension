@@ -5,7 +5,7 @@ Chrome extension that adds a right-click context menu to translate selected text
 
 [Official Documentation for Kagi Translate](https://help.kagi.com/kagi/ai/translate.html)  
 
-**Note:** I am not affiliated with Kagi.
+Kagi and the Kagi logo are trademarks of Kagi, Inc. This project is not affiliated with or endorsed by Kagi, Inc.
 
 ## Features
 - Right-click on selected text to access translation options.
@@ -29,4 +29,4 @@ This extension is provided as an unpacked directory for development and testing.
 3. Translate
 
 ## License
-This project is licensed under the MIT License - see the [LICENSE](https://github.com/ib729/Kagi-Translate-Extension/blob/main/LICENSE) file for details.
+MIT
