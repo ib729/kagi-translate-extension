@@ -20,8 +20,6 @@ This extension is provided as an unpacked directory for development and testing.
 - Open your browser and navigate to the extensions page.
 - Enable "Developer mode."
 - Click "Load unpacked" and select the this project's directory.
-### Verify Installation
-- The extension should appear in your extensions list as "Kagi Translate".
 
 ## Usage
 1. Select Text
