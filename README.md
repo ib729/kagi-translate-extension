@@ -3,7 +3,7 @@ This project is no longer maintained. Please use the [official extension](https:
 # Kagi Translate Extension
 Chrome extension that adds a right-click context menu to translate selected text using Kagi Translate. Offers two modes: "Standard" for quick translations and "Best" for high-quality results.
 
-[Official Documentation for Kagi Translate](https://help.kagi.com/kagi/ai/translate.html)  
+[Official Documentation for Kagi Translate](https://help.kagi.com/kagi/translate/)  
 
 Kagi and the Kagi logo are trademarks of Kagi, Inc. This project is not affiliated with or endorsed by Kagi, Inc.
 
