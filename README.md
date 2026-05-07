@@ -15,12 +15,11 @@ Kagi and the Kagi logo are trademarks of Kagi, Inc. This project is not affiliat
 This extension is provided as an unpacked directory for development and testing. Follow these steps to install it on any Chromium based browser. (Chrome, Edge, Brave, Arc, etc)
 
 ### Download the Extension:
-- Clone this repository or download the ZIP file.
-- If you downloaded the ZIP file, extract it to a folder.
+- Clone this repository or download the archive.
 ### Load the Extension:
 - Open your browser and navigate to the extensions page.
 - Enable "Developer mode."
-- Click "Load unpacked" and select the kagi-translate-extension folder.
+- Click "Load unpacked" and select the this project's directory.
 ### Verify Installation
 - The extension should appear in your extensions list as "Kagi Translate".
 
